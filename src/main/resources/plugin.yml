@@ -1,0 +1,15 @@
+name: ModernPractice
+version: 1.0.0
+main: com.srt.practice.PracticePlugin
+api-version: '1.21'
+commands:
+  prac:
+    description: Practice admin and stats commands
+    usage: /prac <setlobby|setspawn|gui|stats>
+  queue:
+    description: Open queue GUI
+    usage: /queue
+  party:
+    description: Party management commands
+    aliases: [p]
+    usage: /party <create|invite|accept|leave|disband>
